@@ -1,0 +1,7 @@
+langchain
+langgraph
+langchain-openai
+python-dotenv
+bedrock-agentcore
+awscli
+boto3
